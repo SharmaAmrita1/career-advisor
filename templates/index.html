@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Career Path Advisor</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="header">
+    <h1>Smart Career Path Advisor</h1>
+    <p>AI-based Career Guidance System</p>
+</div>
+
+<div class="container">
+    <form method="post" enctype="multipart/form-data">
+
+        <div class="section-title">Your Skills & Interests</div>
+        <textarea name="interest" placeholder="Example: I enjoy programming, problem-solving, and working with data" required></textarea>
+
+        <div class="section-title">Upload Academic / Skill Certificate</div>
+        <input type="file" name="certificate">
+
+        <div class="section-title">Career Area You Explored</div>
+        <select name="clicked">
+            <option>Software Developer</option>
+            <option>Data Analyst</option>
+            <option>Web Developer</option>
+            <option>Cyber Security</option>
+            <option>AI Engineer</option>
+        </select>
+
+        <button type="submit">Analyze Career Path</button>
+    </form>
+</div>
+
+<div class="footer">
+    © 2026 Smart Career Advisor | BCA Mini Project
+</div>
+
+</body>
+</html>
